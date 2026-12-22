@@ -43,6 +43,7 @@ The process of creating motion and shape change.
     + **[Are we animated yet?](https://birtles.github.io/areweanimatedyet/)**: This page tracks the progress of implementing the Web Animations API in Firefox.
     + **[WAAPI Browser Support Test (+ Polyfill)](http://codepen.io/danwilson/pen/XmWraY)**: This codepen tests whether and to which extend your browser supports Web Animations API. The test is run after including the Polyfill.
     + **[Web Animations Polyfill](https://github.com/web-animations/web-animations-js)**: JavaScript implementation of the Web Animations API.
++ **[Through a Spiral Galaxy — DSH Explore](https://dshapp.ai/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f)**: Move through Marko Vineli’s spiral galaxy to see how the apparent motion of near and distant stars conveys depth.
 
 
 ------------------
